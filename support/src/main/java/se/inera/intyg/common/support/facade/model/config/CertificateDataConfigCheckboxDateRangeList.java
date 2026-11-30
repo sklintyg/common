@@ -60,6 +60,7 @@ public class CertificateDataConfigCheckboxDateRangeList implements CertificateDa
   List<CheckboxDateRange> list;
   @With String previousDateRangeText;
   boolean hideWorkingHours;
+  boolean hideSickLeavePeriodWarning;
   LocalDate min;
   LocalDate max;
 
